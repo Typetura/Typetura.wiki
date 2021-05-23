@@ -55,21 +55,32 @@ Typetura is different from other typesetting methods. Instead of creating a rule
 <tr>
   <td>Works with any unit</td>
   <td>✅</td>
-  <td></td>
-  <td></td>
+  <td>🚫</td>
+  <td>🚫</td>
   <td>✅</td>
 </tr>
 <tr>
   <td>Respects browser font size adjustment (for accessibility)</td>
   <td>✅</td>
-  <td></td>
-  <td></td>
+  <td>*️⃣ ³</td>
+  <td>⚠️ ⁴</td>
   <td>✅</td>
 </tr>
 <tr>
   <td>Requires JS</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>Yes ⁵</td>
+  <td>Yes</td>
+  <td>No</td>
+  <td>No</td>
 </tr>
+</table>
+
+¹ _This will be supported with the introduction of element queries and corresponding units._
+
+² _Textblock supports weight variations._
+
+³ _Textblock supports this, FlowType does not._
+
+⁴ _Shifts can occur that misalign the interpolation with breakpoints._
+
+⁵ _This JS here is similar to a CSS feature polyfill. Progressively enhanced and 1.47 KB gzipped._
