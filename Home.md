@@ -1,3 +1,5 @@
+# Introduction to Typetura
+
 [Typetura](https://typetura.com/) is an [intrinsic typography](https://css-tricks.com/intrinsic-typography-is-the-future-of-styling-text-on-the-web/) technology that makes breakpoints obsolete. It enables you to design with more flexibility, while dramatically reducing code.
 
 Typetura is different from other typesetting methods. Instead of creating a ruleset for every new space where type exists in your layout, Typetura measures and understands those different spaces, and ensures your type adapts perfectly every time. This reduces your code by up to 90%, saving you time designing and developing. For example, if your website is using Typetura, your hero, article links, and trending articles, will use a single headline style that adapts to each of these areas in your layout.
