@@ -1,8 +1,8 @@
 Typetura is a web technology that allows for fluid adjustment of CSS styles. It was created for [intrinsic typography](https://css-tricks.com/intrinsic-typography-is-the-future-of-styling-text-on-the-web/) and fluid text scaling.
 
-* [Hello world tutorial](/hello-world)
-* [Detailed documentation](/documentation)
-* [How typetura.css works](/how-typetura-works)
+* [Hello world tutorial]
+* [Detailed documentation]
+* [How typetura.css works]
 
 ## What is Typetura?
 
