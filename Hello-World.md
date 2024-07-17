@@ -52,9 +52,11 @@ h1 {
 @keyframes h1 {
   0% {
     font-size: 1rem;
+    line-height: 1.2
   }
   100% {
     font-size: 5rem;
+    line-height: 1;
   }
 }
 ```
