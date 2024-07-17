@@ -2,12 +2,12 @@ To style using Typetura there are three main areas that would be helpful to unde
 
 # Containers
 
-Containers
+Coming soon
 
 # Typetura elements
 
-Typetura elements
+Coming soon
 
 # Styles
 
-Styles
+Coming soon
