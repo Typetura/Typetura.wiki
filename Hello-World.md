@@ -1,3 +1,5 @@
+# Content
+
 Let’s start with some HTML on a page:
 
 ```html
@@ -24,6 +26,8 @@ We want to change the size of the `h1`. Let’s attach Typetura’s styles to th
 </article>
 ```
 
+# Styles
+
 Now we can style this using [CSS keyframe animations](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes).
 
 ```css
@@ -39,6 +43,8 @@ h1 {
   }
 }
 ```
+
+# Additional styles
 
 You did it! You wrote your first Typetura styles. You may want to adjust the start and end position, as well as the easing curve.
 
